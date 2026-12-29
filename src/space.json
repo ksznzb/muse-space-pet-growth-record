@@ -1,0 +1,8 @@
+{
+  "description": "A pet growth record tracker: weight, deworming, vaccines, grooming, diet, length, diary and medical records with due-date reminders. Starts empty; the user creates their own pet profile on first open.",
+  "entry": "client/dist/index.html",
+  "name": "宠物成长记录",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "pet-growth-record"
+}

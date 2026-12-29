@@ -1,0 +1,11 @@
+{
+  "spec": "1",
+  "name": "宠物成长记录",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": ["宠物", "猫", "狗", "成长记录", "驱虫疫苗"],
+  "summary": "给毛孩子记体重、驱虫、疫苗和成长日常",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "sources": []
+}
